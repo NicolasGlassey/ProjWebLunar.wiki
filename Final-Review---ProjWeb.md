@@ -5,7 +5,11 @@ Vous avez probablement reçu via l’intranet, par l’intermédiaire de votre m
 Il me tient à cœur de détailler cette évaluation, même si vous avez régulièrement eu mes retours, notamment lors des reviews.
 
 ## Féliciations
-Vous avez -vraiment- tenté l'aventure collaborative. Malheureusement ceci n'a pas été totalement (au niveau du backlog) payant. 
+Vous avez -vraiment- tenté l'aventure collaborative. Malheureusement ceci n'a pas été totalement (au niveau du backlog) payant.
+
+La communication avec moi a été très bonne. Entre vous il y a eu des tensions que vous avez réussis à gérer sans m'impliquer.
+
+Lors des reviews, vous avez été très ouverts à mes retours et avez rapidement amélioré vos pratiques. Ceci est assez épatant, surtout sachant le niveau de stress de certain-e durant ces sessions. 
 
 Je tiens à continuer sur cette voie avec vous, tout en limitant les impacts négatifs tels que:
 * déstabilisation de fonctionnalités qui, précédemment, fonctionnaient.
