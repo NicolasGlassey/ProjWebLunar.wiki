@@ -1,4 +1,4 @@
-# Action a prendre pour amélioré les performances général de l'équipe :
+# Action a prendre pour améliorer les performances général de l'équipe :
 
 ## Si possible :
 
