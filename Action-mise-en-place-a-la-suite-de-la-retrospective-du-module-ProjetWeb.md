@@ -23,7 +23,9 @@ Mettre en place 3-4 période de travail collaboratif dans une salle pourvue d'un
 *  Travail de façons efficace 
 *  Prend Généralement l’ordinateur lors des srpint rewe mais n’ai pas au point avec le vocabulaire et le site (où se situe les choses) idem pour github
 
-
+-Adam
+*  Ne communique pas assez (Surtout avec son collègue system)
+*  Travail de façons efficace mais seulement lorsqu'on le met un peut sous pression
 
 
 
