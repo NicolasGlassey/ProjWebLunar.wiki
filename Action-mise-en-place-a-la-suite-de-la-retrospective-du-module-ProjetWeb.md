@@ -14,9 +14,10 @@ Mettre en place 3-4 période de travail collaboratif dans une salle pourvue d'un
 *  Ne communique pas assez (ou de façon pas claire)
 *  Travail de façons efficace(solo)
 
--Nathan (Avis a rédiger)
+-Nathan
 *  Ne communique pas assez (ou de façon pas claire)
 *  Travail de façons efficace (en solo)
+* A du mal a travailler en binome
 
 -Pierrot
 *  Ne communique pas assez (ou de façon pas claire)
