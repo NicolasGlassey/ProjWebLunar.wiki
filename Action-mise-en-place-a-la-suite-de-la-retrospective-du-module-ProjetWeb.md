@@ -6,6 +6,26 @@ Organiser une période (idéalement le jeudi) pour faire entre nous une mise au 
 
 Mettre en place 3-4 période de travail collaboratif dans une salle pourvue d'un Beamer.
 
+## Avis sur collaborateur
+
+-Elodie
+*  S’excuse trop
+*  Pendent ces explications ne vas pas droit au but.
+*  Ne communique pas assez (ou de façon pas claire)
+*  Travail de façons efficace(solo)
+
+-Nathan (Avis a rédiger)
+*  Ne communique pas assez (ou de façon pas claire)
+*  Travail de façons efficace (en solo)
+
+-Pierrot
+*  Ne communique pas assez (ou de façon pas claire)
+*  Travail de façons efficace 
+*  Prend Généralement l’ordinateur lors des srpint rewe mais n’ai pas au point avec le vocabulaire et le site (où se situe les choses) idem pour github
+
+
+
+
 
 ## A faire impérativement : 
 *  rendre le travail même quand il n'est pas fini et parfait.
